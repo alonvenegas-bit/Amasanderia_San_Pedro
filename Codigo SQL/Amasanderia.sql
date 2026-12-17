@@ -1,7 +1,7 @@
 
-DROP DATABASE IF EXISTS Amasanderia_san_pedro;
-CREATE DATABASE Amasanderia_san_pedro CHARACTER SET utf8mb4 COLLATE utf8mb4_spanish_ci;
-USE `Amasanderia_san_pedro`;
+DROP DATABASE IF EXISTS amasanderia_san_pedro;
+CREATE DATABASE amasanderia_san_pedro CHARACTER SET utf8mb4 COLLATE utf8mb4_spanish_ci;
+USE `amasanderia_san_pedro`;
 
 DROP TABLE IF EXISTS producto;
 DROP TABLE IF EXISTS tipo_producto;
